@@ -1,12 +1,14 @@
 {
   "manifest_version": 3,
-  "name": "AI Chat Navigator",
-  "version": "1.0",
-  "description": "Navigate ChatGPT conversations easily",
+  "name": "Chat Scout",
+  "version": "2.0",
+  "description": "Navigate ChatGPT, Claude & DeepSeek conversations easily",
   "permissions": ["activeTab", "scripting"],
   "host_permissions": [
     "https://chat.openai.com/*",
-    "https://chatgpt.com/*"
+    "https://chatgpt.com/*",
+    "https://claude.ai/*",
+    "https://chat.deepseek.com/*"
   ],
   "action": {
     "default_popup": "popup.html"
@@ -15,7 +17,9 @@
     {
       "matches": [
         "https://chat.openai.com/*",
-        "https://chatgpt.com/*"
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://chat.deepseek.com/*"
       ],
       "js": ["content.js"]
     }
